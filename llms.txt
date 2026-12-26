@@ -1,0 +1,42 @@
+﻿# Weilin's Blog
+> Weilin（Wei-Lin Wen）的個人部落格：一位 AI / 軟體工程師，分享平行程式設計、Agent 工作流與 RAG 等技術內容，以及程式解題（UVa / CPE / LeetCode）、專案、工具與生活。
+
+Author: Weilin Wen (Wei-Lin Wen), AI / Software Engineer. About: https://weilin1205.github.io/about/
+
+## Key Pages
+- [首頁](https://weilin1205.github.io/)
+- [歸檔](https://weilin1205.github.io/archive/)
+- [關於我](https://weilin1205.github.io/about/)
+- [友鏈](https://weilin1205.github.io/friends/): 收藏一些值得一逛的部落格與網站，推薦給你；也歡迎來交換友鏈
+- [留言](https://weilin1205.github.io/guestbook/): 歡迎在這裡留下你的足跡，分享你的想法和建議
+- [動態](https://weilin1205.github.io/dynamic/): 隨手記下此刻的想法與日常。
+- [專案](https://weilin1205.github.io/projects/): 這裡展示我開發過的專案
+- [相簿](https://weilin1205.github.io/gallery/): 記錄生活中的美好瞬間
+- [書籤導航](https://weilin1205.github.io/booknav/): 收藏一些好用的網站，按分類整理
+- [贊助](https://weilin1205.github.io/sponsor/): 如果我的內容對你有幫助，歡迎透過以下方式支持我，你的鼓勵是我持續創作的動力！
+
+## Recent Posts
+- [程式解題通用技巧總整理](https://weilin1205.github.io/posts/uva-exam-tips/): 題目的輸入格式千變萬化，掌握以下幾種模式幾乎能應付所有情況。
+- [Markdown 語法與部落格擴充語法大彙整](https://weilin1205.github.io/posts/markdownhexo/): 部落格搬到 Astro 後的寫作語法總整理：標準 Markdown，加上提示框、分頁、摺疊、按鈕、PDF、影片、GitHub 卡片、聯盟行銷卡片、關於頁區塊與 SEO 寫作慣例，每個語法都附原始碼和實際效果。
+- [CPE必考一顆星選集49題全詳解](https://weilin1205.github.io/2022/07/28/UVa/CPEbasic/): CPE(Collegiate Programming Examination)必考一星題選集49題詳解
+- [How to Install Anaconda & Miniconda on Ubuntu: A Complete Guide](https://weilin1205.github.io/posts/setconda/): A step-by-step guide to installing Anaconda and Miniconda on Ubuntu
+- [How to Fix the 'Package caption Warning' in LaTeX: A Complete Guide](https://weilin1205.github.io/posts/c0495fae/): Package caption Warning: Unknown document class (or package), standard defaults will be used…
+- [本地端部署生成式AI：使用 Ollama+Open WebUI 打造你的私人助理](https://weilin1205.github.io/posts/290592c4/): 用 Ollama + Open WebUI 在本機部署繁中 TAIDE 模型
+- [UVa 10035 - Primary Arithmetic](https://weilin1205.github.io/posts/uva10035/): 回到 CPE 必考一顆星 49 題選集 程式解題通用技巧總整理
+- [Install and Use Docker on Ubuntu 22.04](https://weilin1205.github.io/posts/docker/)
+- [UVa 10050 Hartals](https://weilin1205.github.io/posts/UVa10050/): 回到 CPE 必考一顆星 49 題選集 程式解題通用技巧總整理
+- [UVa 100 - The 3n+1 problem](https://weilin1205.github.io/posts/uva100/): 回到 CPE 必考一顆星 49 題選集 程式解題通用技巧總整理
+- [Upgrading Python to the Latest Version on Ubuntu Linux](https://weilin1205.github.io/posts/linuxpython/)
+- [LeetCode 63 - Unique Paths II](https://weilin1205.github.io/posts/LeetCode-63-Unique-Paths-II/): LeetCode 63 - Unique Paths II Accepted Solutions
+- [LeetCode 120 - Triangle](https://weilin1205.github.io/posts/LeetCode-120-Triangle/): LeetCode 120 - Triangle Accepted Solutions
+- [LeetCode 198 - House Robber](https://weilin1205.github.io/posts/LeetCode-198-House-Robber/): LeetCode 198 - House Robber Accepted Solutions
+- [LeetCode 74 - Search a 2D Matrix](https://weilin1205.github.io/posts/LeetCode-74-Search-a-2D-Matrix/): LeetCode 74 - Search a 2D Matrix Accepted Solutions
+- [LeetCode 931 - Minimum Falling Path Sum](https://weilin1205.github.io/posts/LeetCode-931-Minimum-Falling-Path-Sum/): LeetCode 931 - Minimum Falling Path Sum Accepted Solutions
+- [01 knapsack](https://weilin1205.github.io/posts/01knapsack/): Introduction of 01knapsack algorithm
+- [LeetCode 9 - Palindrome Number](https://weilin1205.github.io/posts/LeetCode-9-Palindrome-Number/): LeetCode 9 - Palindrome Number Accepted Solutions
+- [C++ Data Type Ranges](https://weilin1205.github.io/posts/Cpp-Data-Type-Ranges/)
+- [UVa 10055 - Hashmat the brave warrior](https://weilin1205.github.io/posts/uva10055/): 回到 CPE 必考一顆星 49 題選集 程式解題通用技巧總整理
+
+## English versions
+- [English home](https://weilin1205.github.io/en/)
+- [English RSS feed](https://weilin1205.github.io/en/rss.xml)

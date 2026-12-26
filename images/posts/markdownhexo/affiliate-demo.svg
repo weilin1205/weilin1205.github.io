@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Book illustration">
+  <rect width="240" height="240" fill="#e6f6f3"/>
+  <g stroke="#1c1c1c" stroke-width="6" stroke-linejoin="round">
+    <path d="M60 46h104a16 16 0 0 1 16 16v132H76a16 16 0 0 1-16-16z" fill="#5cc7b4"/>
+    <path d="M60 178a16 16 0 0 1 16-16h104v32H76a16 16 0 0 1-16-16z" fill="#fff"/>
+    <path d="M92 82h56M92 106h40" stroke-linecap="round"/>
+  </g>
+  <circle cx="176" cy="60" r="22" fill="#ffd166" stroke="#1c1c1c" stroke-width="6"/>
+  <path d="M176 48v24M164 60h24" stroke="#1c1c1c" stroke-width="5" stroke-linecap="round"/>
+</svg>
