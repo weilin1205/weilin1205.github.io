@@ -1,0 +1,17 @@
+台灣風景相簿：照片來源與授權
+Photos in this album: sources and licences
+
+這些照片都來自 Wikimedia Commons，以 CC0 1.0 公眾領域貢獻宣告釋出（不需要標示來源，這裡列出以示感謝）。
+已縮小尺寸並轉成 WebP。
+All photos are from Wikimedia Commons under the CC0 1.0 Public Domain Dedication
+(no attribution required; given as a courtesy). Resized and re-encoded to WebP.
+
+jiufen-old-street.webp                 九份老街                  clvs7           https://commons.wikimedia.org/wiki/File:20230604_Jioufen,_Taiwan.jpg
+taipei-101-elephant-mountain.webp      象山眺望台北 101          Balon Greyjoy   https://commons.wikimedia.org/wiki/File:20190418_Elephant_Mountain_view-3.jpg
+taroko-gorge-suspension-bridge.webp    太魯閣峽谷吊橋            Balon Greyjoy   https://commons.wikimedia.org/wiki/File:20190417_Taroko_Gorge-1.jpg
+sun-moon-lake-lalu-island.webp         日月潭拉魯島              S099001         https://commons.wikimedia.org/wiki/File:Lalu_Island_2015-02-10.jpg
+yangmingshan-autumn.webp               陽明山的秋天              Ying Chu Chen   https://commons.wikimedia.org/wiki/File:Autumn_In_Yanmin_Mountain_(230615365).jpeg
+yehliu-geopark.webp                    野柳地質公園              Balon Greyjoy   https://commons.wikimedia.org/wiki/File:20190415_Yehliu_geopark_rock_formations-5.jpg
+jiufen-alley-night.webp                九份夜晚的巷弄            lumoplank       https://commons.wikimedia.org/wiki/File:JiufenAlley.jpg
+taroko-gorge.webp                      太魯閣峽谷                Balon Greyjoy   https://commons.wikimedia.org/wiki/File:20190417_Taroko_Gorge-19.jpg
+ershui-path.webp                       二水步道                  Saimmx          https://commons.wikimedia.org/wiki/File:20260602_143949_Ershui_path.jpg

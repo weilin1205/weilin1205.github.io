@@ -1,0 +1,1 @@
+import"./config.CcrkIo4L.js";import{r as i,s as n,t as s}from"./locale.BVEpnmTK.js";var b=t=>{const a="/".endsWith("/")?"/".slice(0,-1):"/",r=t.split(/[?#]/)[0];if(r==="/"||r===a||r==="/")return!0;if(i()){const e=n(r);if(e===s||e===`${s}/`)return!0}return!1};export{b as t};
